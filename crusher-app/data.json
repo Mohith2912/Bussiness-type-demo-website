@@ -1,0 +1,92 @@
+{
+  "users": [
+    {
+      "id": "uf4rkjughqe",
+      "username": "Dharshan",
+      "password": "29122007",
+      "name": "Mohith Dharshan",
+      "role": "OWNER",
+      "subscription_status": "ACTIVE"
+    },
+    {
+      "id": "56u244xi5un",
+      "username": "rohith",
+      "password": "121212",
+      "name": "rohith",
+      "role": "MANAGER",
+      "subscription_status": "PENDING"
+    },
+    {
+      "id": "y7re1cs3phj",
+      "username": "nova",
+      "password": "787878",
+      "name": "S Nithish",
+      "role": "ACCOUNTANT",
+      "subscription_status": "N/A"
+    },
+    {
+      "id": "cb3e8fd",
+      "name": "Rohith",
+      "username": "Mohith",
+      "password": "121212",
+      "role": "MANAGER"
+    }
+  ],
+  "lorries": [
+    {
+      "id": "8fukyxy",
+      "number": "TN-46-AB-8898",
+      "status": "AVAILABLE"
+    },
+    {
+      "id": "bd7oszw",
+      "number": "TN-46-AB-4451",
+      "status": "AVAILABLE"
+    }
+  ],
+  "drivers": [
+    {
+      "id": "n0su8sf",
+      "name": "Mohith Dharshan",
+      "phone": "7845122655",
+      "status": "AVAILABLE"
+    },
+    {
+      "id": "j5c8q2n",
+      "name": "Rohith",
+      "phone": "8940989378",
+      "status": "AVAILABLE"
+    }
+  ],
+  "trips": [
+    {
+      "id": "k03coajqjkm",
+      "lorryId": "8fukyxy",
+      "driverId": "n0su8sf",
+      "departureTime": "2026-02-13T03:30",
+      "departurePlace": "Perambalur",
+      "arrivalPlace": "Trichy",
+      "loadCount": 6,
+      "dieselLiters": 199.9,
+      "dieselCost": 19090.45,
+      "status": "APPROVED",
+      "createDate": "2026-02-13T10:32:23.640Z",
+      "createdBy": "y7re1cs3phj"
+    },
+    {
+      "id": "o3akktqnotj",
+      "lorryId": "bd7oszw",
+      "driverId": "j5c8q2n",
+      "material": "P_SAND",
+      "departureTime": "2026-02-14T05:00",
+      "departurePlace": "Perambalur",
+      "arrivalPlace": "Trichy",
+      "loadCount": 6,
+      "dieselLiters": 99.9,
+      "dieselCost": 9540.45,
+      "status": "APPROVED",
+      "createDate": "2026-02-13T10:55:00.308Z",
+      "createdBy": "y7re1cs3phj"
+    }
+  ]
+}

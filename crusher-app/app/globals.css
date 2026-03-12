@@ -1,0 +1,221 @@
+/* Standard Tailwind CSS directives. If your IDE shows warnings, ensure you have the Tailwind CSS extension installed. */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+  .font-outfit {
+    font-family: var(--font-outfit), var(--font-inter), sans-serif;
+  }
+}
+
+@layer base {
+  :root {
+    /* Light theme tokens (centralized) */
+    --background: 210 40% 98%;
+    --foreground: 222.2 84% 4.9%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 222.2 84% 4.9%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 222.2 84% 4.9%;
+
+    /* Primary accent set to indigo tones */
+    --primary: 241 76% 54%;
+    /* indigo */
+    --primary-foreground: 210 40% 98%;
+
+    --secondary: 241 76% 96%;
+    --secondary-foreground: 222.2 47.4% 11.2%;
+
+    --muted: 210 40% 96.1%;
+    --muted-foreground: 215.4 16.3% 46.9%;
+
+    --accent: 241 76% 54%;
+    --accent-foreground: 210 40% 98%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 220 14% 94%;
+    --input: 220 14% 94%;
+    --ring: 241 76% 64%;
+
+    --radius: 0.5rem;
+  }
+
+  /* Derived / helper variables */
+  :root {
+    --primary-dark: 241 76% 16%;
+    --primary-darker: 241 76% 12%;
+
+    --success: 142 47% 48%;
+    --error: 0 84% 60%;
+    --info: 210 80% 50%;
+  }
+
+  .dark {
+    /* Dark theme tokens aligned with indigo accent */
+    --background: 222.2 84% 4.9%;
+    --foreground: 210 40% 98%;
+
+    --card: 222.2 84% 4.9%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 222.2 84% 4.9%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 241 76% 62%;
+    --primary-foreground: 222.2 47.4% 11.2%;
+
+    --secondary: 241 76% 24%;
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 217.2 32.6% 17.5%;
+    --muted-foreground: 215 20.2% 65.1%;
+
+    --accent: 241 76% 62%;
+    --accent-foreground: 210 40% 98%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 217.2 32.6% 17.5%;
+    --input: 217.2 32.6% 17.5%;
+    --ring: 241 76% 58%;
+  }
+
+  /* Semantic utility classes that use CSS tokens */
+  .bg-primary-dark {
+    background-color: hsl(var(--primary-dark));
+  }
+
+  .border-primary-darker {
+    border-color: hsl(var(--primary-darker));
+  }
+
+  .text-primary {
+    color: hsl(var(--primary));
+  }
+
+  .bg-success-soft {
+    background-color: hsl(var(--success) / 0.08);
+  }
+
+  .border-success {
+    border-color: hsl(var(--success) / 0.2);
+  }
+
+  .text-success {
+    color: hsl(var(--success));
+  }
+
+  .bg-error-soft {
+    background-color: hsl(var(--error) / 0.08);
+  }
+
+  .text-error {
+    color: hsl(var(--error));
+  }
+
+  .border-error {
+    border-color: hsl(var(--error) / 0.2);
+  }
+
+  .bg-info-soft {
+    background-color: hsl(var(--info) / 0.08);
+  }
+
+  .text-info {
+    color: hsl(var(--info));
+  }
+
+  .border-info {
+    border-color: hsl(var(--info) / 0.2);
+  }
+
+  /* Solid semantic colors */
+  .bg-primary-soft {
+    background-color: hsl(var(--primary) / 0.12);
+  }
+
+  .bg-primary-gradient {
+    background: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--accent) / 0.9));
+  }
+
+  .bg-success {
+    background-color: hsl(var(--success));
+  }
+
+  .bg-warning {
+    background-color: hsl(42 95% 50%);
+  }
+
+  .text-warning {
+    color: hsl(42 95% 50%);
+  }
+
+  .bg-info {
+    background-color: hsl(var(--info));
+  }
+
+  .bg-error {
+    background-color: hsl(var(--error));
+  }
+}
+
+@layer base {
+  * {
+    border-color: hsl(var(--border));
+  }
+
+  body {
+    background-color: hsl(var(--background));
+    color: hsl(var(--foreground));
+    @apply text-base font-normal leading-relaxed tracking-normal;
+  }
+
+  /* Enhanced Typography */
+  h1 {
+    @apply text-3xl font-bold tracking-tight text-foreground mb-4;
+  }
+
+  h2 {
+    @apply text-2xl font-bold tracking-tight text-foreground mb-3;
+  }
+
+  h3 {
+    @apply text-xl font-semibold tracking-tight text-foreground mb-2;
+  }
+
+  h4,
+  h5,
+  h6 {
+    @apply text-lg font-semibold text-foreground mb-2;
+  }
+
+  p {
+    @apply text-base leading-relaxed text-foreground/90;
+  }
+
+  /* Better muted text contrast in dark mode */
+  .dark .text-muted-foreground {
+    @apply text-slate-300;
+  }
+
+  /* Improve readability for small text */
+  small {
+    @apply text-sm font-normal leading-snug text-foreground/85;
+  }
+
+  /* Base text utility enhancements - avoid applying to self */
+  .text-xs-subtle {
+    @apply text-xs font-normal leading-tight text-foreground/80;
+  }
+
+  /* Link styling */
+  a {
+    @apply text-primary hover:text-primary/80 hover:underline transition-colors;
+  }
+}
